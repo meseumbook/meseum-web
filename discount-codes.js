@@ -26,6 +26,7 @@ const DISCOUNT_CODES = {
   'yuto': { type: 'percent', rate: 0.9, startDate: '2026-11-09', endDate: '2026-11-16' },
   'moon': { type: 'percent', rate: 0.9, startDate: '2026-11-24', endDate: '2026-12-01' },
   'moonmoon': { type: 'percent', rate: 0.9 },
+  'sansan': { type: 'percent', rate: 0.9 },
   'luchi': { type: 'percent', rate: 0.9, startDate: '2026-12-16', endDate: '2026-12-23' },
   'ourtime': { type: 'percent', rate: 0.9, startDate: '2026-08-25', endDateTime: '2026-09-02T12:59:00' },
   'hanguan': { type: 'percent', rate: 0.9, startDate: '2026-09-09', endDate: '2026-09-17' },
