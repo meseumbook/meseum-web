@@ -28,6 +28,7 @@ const DISCOUNT_CODES = {
   'moonmoon': { type: 'percent', rate: 0.9 },
   'sansan': { type: 'percent', rate: 0.9 },
   'luchi': { type: 'percent', rate: 0.9, startDate: '2026-12-16', endDate: '2026-12-23' },
+  'akanefilm': { type: 'percent', rate: 0.9, startDate: '2026-12-30', endDate: '2027-01-07' },
   'ourtime': { type: 'percent', rate: 0.9, startDate: '2026-08-25', endDateTime: '2026-09-02T12:59:00' },
   'hanguan': { type: 'percent', rate: 0.9, startDate: '2026-09-09', endDate: '2026-09-17' },
   'starmijan': { type: 'percent', rate: 0.9, endDate: '2026-09-24' },
